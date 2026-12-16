@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Así funciona Claudia</title>
+<meta name="claude:search" content="Guía sencilla para amigos y familia sobre Claudia, una asistente que contesta en los chats de WhatsApp y Telegram como tercera persona. Explica cuándo contesta, qué puede hacer, qué no hace y cómo pedirle que se calle. Diseño minimalista negro y crema con su retrato ilustrado y un chat animado.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf6ef,#141312);--ink:light-dark(#151413,#f3ede3);--mute:light-dark(#77716a,#a29b92);--line:light-dark(#e8e1d6,#2a2826);--chip:light-dark(#f1ebe1,#1d1b19);--acc:#e0782f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:960px;margin:auto;padding-inline:max(5vw,16px)}
+section{padding-block:clamp(36px,6vw,72px);border-top:1px solid var(--line)}
+h1{font-size:clamp(36px,6vw,52px);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:0 0 16px}
+h2{font-size:28px;line-height:1.1;font-weight:800;letter-spacing:-.01em;margin:0 0 6px}
+h3{font-size:17px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:62ch}
+.sub{color:var(--mute);font-size:18px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding-block:clamp(40px,7vw,88px)}
+.yo{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.av{position:relative;width:84px;height:84px;flex:none}
+.av img{width:100%;height:100%;border-radius:50%;display:block;position:relative}
+.av::before{content:"";position:absolute;inset:-8px;border-radius:50%;background:radial-gradient(circle,#e0782f66,transparent 70%);animation:brillo 3.2s ease-in-out infinite}
+.yo b{display:block;font-size:18px}.yo span{color:var(--mute);font-size:14px}
+.on{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--acc);margin-right:6px;animation:late 1.6s ease-in-out infinite}
+.chat{background:#141312;color:#f3ede3;border-radius:24px;padding:18px;display:grid;gap:10px;min-height:250px;align-content:start}
+.m{max-width:85%;padding:10px 14px;border-radius:16px;font-size:15px;background:#26231f;opacity:0;transform:translateY(8px);animation:entra .5s ease forwards}
+.m.al{justify-self:end;background:#f3ede3;color:#151413}
+.m.cl{border:1px solid #e0782f88}
+.m small{display:block;color:#e0782f;font-size:13px;margin-top:4px}
+.m1{animation-delay:.3s}.m2{animation-delay:1.3s}.esc{animation-delay:2.2s}.m3{animation-delay:3.6s}
+.esc{width:64px;display:flex;gap:5px;justify-content:center;animation:entra .3s ease 2.2s forwards,sale .3s ease 3.5s forwards}
+.esc i{width:7px;height:7px;border-radius:50%;background:#a29b92;animation:late 1s ease-in-out infinite}.esc i:nth-child(2){animation-delay:.15s}.esc i:nth-child(3){animation-delay:.3s}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px 36px;margin-top:28px}
+.it{padding-left:16px;border-left:2px solid var(--line);transition:border-color .25s}
+.it:hover{border-color:var(--acc)}
+.it p{color:var(--mute);margin:0}
+.it q{color:var(--ink);font-weight:500}
+.no{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 36px}
+.no li{padding:12px 0;border-bottom:1px solid var(--line)}
+.no li::before{content:"—";color:var(--acc);font-weight:800;margin-right:10px}
+.cmd{margin-top:24px;display:grid}
+.cmd div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.cmd span{color:var(--mute)}
+footer{padding-block:32px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@keyframes entra{to{opacity:1;transform:none}}
+@keyframes sale{to{opacity:0;height:0;padding:0;margin:-5px 0}}
+@keyframes late{50%{opacity:.35}}
+@keyframes brillo{50%{transform:scale(1.12);opacity:.6}}
+@media(max-width:720px){.top{grid-template-columns:minmax(0,1fr)}.cmd div{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.m{opacity:1;transform:none}.esc{display:none}}
+</style>
+</head>
+<body>
+
+<div class="w top">
+ <div>
+  <div class="yo">
+   <div class="av"><img src="claudia.jpg" data-repo="docs/mapa_claudia.jpg" alt="Retrato ilustrado de Claudia"></div>
+   <div><b>Claudia</b><span><i class="on"></i>en línea las 24 horas</span></div>
+  </div>
+  <h1>Así funciona Claudia</h1>
+  <p class="sub">La asistente de Alex. Está en sus chats de WhatsApp y Telegram como una tercera persona y siempre firma <b>— Claudia ✨</b>, para que sepas que es ella y no Alex.</p>
+ </div>
+ <div class="chat" aria-label="Chat de ejemplo">
+  <div class="m m1">¿Quedamos mañana para un café?</div>
+  <div class="m al m2">Claudia, ¿qué noticias hay?</div>
+  <div class="m esc" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="m cl m3">Ahí te van tres titulares de hoy y el tiempo… ¿Y el café a qué hora sería? 🕐<small>— Claudia ✨</small></div>
+ </div>
+</div>
+
+<section><div class="w">
+ <h2>Cuándo contesta</h2>
+ <p class="sub">Entra cuando hace falta o cuando la llaman.</p>
+ <div class="list">
+  <div class="it"><h3>Alex no está</h3><p>A los pocos segundos te contesta ella y luego le cuenta a Alex lo que hablaron. También de noche.</p></div>
+  <div class="it"><h3>La nombras</h3><p>Escribe «Claudia» en cualquier parte del mensaje, aunque Alex esté en el chat.</p></div>
+  <div class="it"><h3>Deslizas un mensaje</h3><p>Responde a un mensaje y pregúntale: <q>Claudia, ¿me explicas esto?</q></p></div>
+  <div class="it"><h3>Se anima sola</h3><p>De vez en cuando suelta un comentario si puede aportar algo. Si no, se queda callada.</p></div>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <h2>Qué puede hacer por ti</h2>
+ <div class="list">
+  <div class="it"><h3>Noticias y el tiempo</h3><p>Titulares del día con su periódico; si repites, te cuenta otros. <q>Claudia, ¿noticias?</q></p></div>
+  <div class="it"><h3>Planes y citas</h3><p>Pregunta la hora y se lo pasa a Alex; cuando él confirma, lo apunta y te avisa: «📅 ¡Listo, agendado!»</p></div>
+  <div class="it"><h3>Explicar y responder</h3><p>Preguntas de saber, una noticia o un mensaje confuso: te lo explica en corto. <q>Claudia, ¿por qué…?</q></p></div>
+  <div class="it"><h3>Fotos, audios y stickers</h3><p>Ve las fotos, escucha las notas de voz, lee enlaces y entiende tus stickers.</p></div>
+  <div class="it"><h3>Recados para Alex</h3><p>Se los pasa y él te contesta cuando pueda. <q>Dile a Alex que me llame</q></p></div>
+  <div class="it"><h3>Platicar</h3><p>Tiene su carácter, sigue el hilo y se acuerda de lo que se habló.</p></div>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <h2>Lo que nunca hace</h2>
+ <ul class="no">
+  <li>Hacerse pasar por Alex</li>
+  <li>Dar datos privados de Alex</li>
+  <li>Prometer dinero o citas sin que Alex confirme</li>
+  <li>Decir que apuntó algo si no lo hizo</li>
+  <li>Platicar de lo íntimo o delicado</li>
+  <li>Meterse en los grupos de trabajo</li>
+ </ul>
+</div></section>
+
+<section><div class="w">
+ <h2>Cómo manejarla</h2>
+ <div class="cmd">
+  <div><b>«Claudia, cállate»</b><span>Se calla un rato en ese chat y vuelve si la llamas.</span></div>
+  <div><b>«Claudia, …»</b><span>Te contesta a ti, a lo que preguntaste.</span></div>
+  <div><b>Pedir mucho a Alex</b><span>A la cuarta vez: «si no me quieres, ni modo…», avisa a Alex y se calla 20 minutos.</span></div>
+  <div><b>Alex escribe</b><span>Se hace a un lado y sigue escuchando por si la necesitan.</span></div>
+ </div>
+</div></section>
+
+<footer><div class="w"><span>Claudia, un proyecto personal de Alex.</span><span>Powered by Linux · hecha con la ayuda de Claude</span></div></footer>
+
+</body>
+</html>
